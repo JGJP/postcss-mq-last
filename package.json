@@ -12,7 +12,7 @@
     "precedence"
   ],
   "author": "J <j@jgarcia.jp>",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": "jgjp/postcss-mq-last",
   "bugs": {
     "url": "https://github.com/jgjp/postcss-mq-last/issues"
